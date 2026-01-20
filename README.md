@@ -32,5 +32,5 @@ Download the dataset from Kaggle:
 
 1. **Clone this repo**
    ```bash
-   git clone https://github.com/Adi11203/Ai-EmailPhishing.git
+   git clone https://github.com/Aryan160302/EmailPhisingDetection.git
    cd Ai-EmailPhishing
